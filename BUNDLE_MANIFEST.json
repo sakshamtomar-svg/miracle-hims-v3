@@ -1,0 +1,24 @@
+{
+  "bundle": "MIRACLE HIMS Final Consolidated Source",
+  "date": "2026-12-30",
+  "working_baseline": "application/miracle_hims_enterprise",
+  "preserved_cds_files": [
+    "clinical_calculators.py",
+    "database.py",
+    "pharmacy_service.py",
+    "rag_service.py"
+  ],
+  "preserved_source_archives": [
+    "clinical-hims-41-modules-starter-v2.zip",
+    "MIRACLE-HIMS-V3-FOUNDATION.zip",
+    "MIRACLE-HIMS-V3-ADVANCED-MULTITENANT.zip",
+    "MIRACLE-HIMS-V3-deployment-baseline.zip",
+    "miracle-hims-v3-starter.zip",
+    "miracle_hims_enterprise_starter.zip",
+    "MIRACLE_HIMS_upgrade_package.zip",
+    "clinical_hims_first_upgrade_pack.zip"
+  ],
+  "module_registry": "module_registry/registry.json",
+  "status": "consolidated source bundle; not a completed or production-ready 41-module HIMS",
+  "v2_protection": "Existing V2 deployment/database must remain untouched"
+}
