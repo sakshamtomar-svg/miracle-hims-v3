@@ -1,0 +1,251 @@
+{
+  "count": 41,
+  "modules": [
+    {
+      "id": 1,
+      "code": "MOD-01",
+      "name": "Patient Registration & MPI",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 2,
+      "code": "MOD-02",
+      "name": "OPD Queue & Triage",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 3,
+      "code": "MOD-03",
+      "name": "IPD Admission & Bed Management",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 4,
+      "code": "MOD-04",
+      "name": "Appointment Scheduling",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 5,
+      "code": "MOD-05",
+      "name": "Electronic Medical Records (EMR)",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 6,
+      "code": "MOD-06",
+      "name": "Doctor CPOE & Orders",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 7,
+      "code": "MOD-07",
+      "name": "Nursing Care & Vitals",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 8,
+      "code": "MOD-08",
+      "name": "Pharmacy & Inventory",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 9,
+      "code": "MOD-09",
+      "name": "Laboratory Information System (LIS)",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 10,
+      "code": "MOD-10",
+      "name": "Radiology & PACS Integration",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 11,
+      "code": "MOD-11",
+      "name": "Billing & Cash Counter",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 12,
+      "code": "MOD-12",
+      "name": "Insurance & TPA Claims",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 13,
+      "code": "MOD-13",
+      "name": "Ayushman Bharat / ABDM Integration",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 14,
+      "code": "MOD-14",
+      "name": "Operation Theatre (OT) Scheduling",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 15,
+      "code": "MOD-15",
+      "name": "CSSD Management",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 16,
+      "code": "MOD-16",
+      "name": "Blood Bank Management",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 17,
+      "code": "MOD-17",
+      "name": "Dietary & Kitchen",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 18,
+      "code": "MOD-18",
+      "name": "Housekeeping & Facility",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 19,
+      "code": "MOD-19",
+      "name": "Biomedical Equipment Maintenance",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 20,
+      "code": "MOD-20",
+      "name": "Emergency & Trauma",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 21,
+      "code": "MOD-21",
+      "name": "ICU Monitoring",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 22,
+      "code": "MOD-22",
+      "name": "Maternity & NICU",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 23,
+      "code": "MOD-23",
+      "name": "Dialysis Unit",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 24,
+      "code": "MOD-24",
+      "name": "Oncology Care",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 25,
+      "code": "MOD-25",
+      "name": "Physiotherapy & Rehab",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 26,
+      "code": "MOD-26",
+      "name": "Dental Module",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 27,
+      "code": "MOD-27",
+      "name": "Ophthalmology Module",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 28,
+      "code": "MOD-28",
+      "name": "Vaccination & Immunization",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 29,
+      "code": "MOD-29",
+      "name": "Telemedicine Portal",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 30,
+      "code": "MOD-30",
+      "name": "Patient Mobile App API",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 31,
+      "code": "MOD-31",
+      "name": "AI Clinical Chatbot & Triage",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 32,
+      "code": "MOD-32",
+      "name": "Clinical Decision Support (CDS)",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 33,
+      "code": "MOD-33",
+      "name": "Document & Consent Management",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 34,
+      "code": "MOD-34",
+      "name": "Inventory & Procurement",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 35,
+      "code": "MOD-35",
+      "name": "Vendor & Purchase Orders",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 36,
+      "code": "MOD-36",
+      "name": "HR & Roster Management",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 37,
+      "code": "MOD-37",
+      "name": "Payroll & Attendance",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 38,
+      "code": "MOD-38",
+      "name": "Finance & General Ledger",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 39,
+      "code": "MOD-39",
+      "name": "Audit Logs & Compliance",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 40,
+      "code": "MOD-40",
+      "name": "Analytics & Executive MIS",
+      "status": "starter_scaffold"
+    },
+    {
+      "id": 41,
+      "code": "MOD-41",
+      "name": "Notifications & SMS/WhatsApp Gateway",
+      "status": "starter_scaffold"
+    }
+  ]
+}
